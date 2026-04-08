@@ -39,7 +39,6 @@ jobs:
       with:
         github_token: ${{ secrets.GITHUB_TOKEN }}
         publish_dir: ./frontend/build
-        cname: buycar.com
 
     - name: Run SEO Audit
       run: |
