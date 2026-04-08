@@ -1,0 +1,22 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://buycar.com/sitemap.xml
+
+# Disallow admin and API endpoints
+Disallow: /admin/
+Disallow: /api/
+Disallow: /uploads/
+
+# Allow all important pages
+Allow: /
+Allow: /inventory
+Allow: /vehicle/
+Allow: /test-drive
+Allow: /financing
+Allow: /trade-in
+Allow: /about
+Allow: /contact
+
+# Crawl delay for polite crawling
+Crawl-delay: 1

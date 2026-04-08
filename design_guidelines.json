@@ -1,0 +1,102 @@
+{
+  "project_name": "BuyCar Edmonton",
+  "theme": "dark",
+  "archetype": "Archetype 4 (Swiss & High-Contrast)",
+  "vibe": "Cinematic, modern, high-end automotive, authoritative, trustworthy, multimillon-dollar professional feel",
+  "typography": {
+    "heading_font": "Cabinet Grotesk",
+    "body_font": "Manrope",
+    "hierarchy": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl tracking-tighter font-black",
+      "h2": "text-3xl sm:text-4xl tracking-tight font-bold",
+      "h3": "text-xl sm:text-2xl tracking-tight font-semibold",
+      "h4": "text-lg font-medium",
+      "body": "text-base leading-relaxed",
+      "label": "text-xs uppercase tracking-[0.2em] font-semibold"
+    }
+  },
+  "colors": {
+    "background_primary": "#0A0A0A",
+    "background_secondary": "#141414",
+    "surface": "#1A1A1A",
+    "primary_accent": "#FF2A00",
+    "primary_accent_hover": "#CC2200",
+    "text_primary": "#FFFFFF",
+    "text_secondary": "#A1A1AA",
+    "border": "rgba(255, 255, 255, 0.1)",
+    "glass_background": "rgba(10, 10, 10, 0.6)"
+  },
+  "layout_spacing": {
+    "container_padding": "p-6 md:p-12 lg:p-24",
+    "section_gap": "gap-16 lg:gap-32",
+    "border_radius": "rounded-sm",
+    "grid_marketing": "grid-cols-1 md:grid-cols-8 lg:grid-cols-12 gap-8 lg:gap-12",
+    "grid_dashboard": "grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-4"
+  },
+  "surface_strategies": {
+    "hero_overlay": "bg-black/50 bg-gradient-to-t from-[#0A0A0A] via-transparent to-transparent",
+    "header": "Crystal Glass - backdrop-blur-xl bg-black/60 border-b border-white/10",
+    "cards_marketing": "Flat background, 1px subtle border, no shadow. Hover: slight lift, subtle white glow",
+    "cards_dashboard": "Grid Borders - visible skeleton, border-collapse styles"
+  },
+  "components": {
+    "buttons": "Square or rounded-sm, primary is Signal Red, hover state is lighter. Text always explicitly defined.",
+    "inputs": "Shadcn standard but heavily customized: bg-transparent, border-white/20, focus:border-white, focus:ring-0",
+    "charts": "Shadcn/Recharts for Admin Dashboard",
+    "animations": "Framer Motion for page transitions. Slow image pans on hover. Lenis for smooth scrolling."
+  },
+  "image_urls": {
+    "hero_background": {
+      "url": "https://images.unsplash.com/photo-1761169331343-df176a83c8a9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTN8MHwxfHNlYXJjaHwyfHxsdXh1cnklMjBzdXYlMjBkYXJrJTIwYWVzdGhldGljfGVufDB8fHx8MTc3NTQ3MDIxOXww&ixlib=rb-4.1.0&q=85",
+      "description": "Black SUV parked inside a dimly lit garage"
+    },
+    "hero_secondary": {
+      "url": "https://images.unsplash.com/photo-1592049670476-a2cfd1a8f2ae?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzJ8MHwxfHNlYXJjaHwzfHxtb2Rlcm4lMjBjYXIlMjBzaG93cm9vbXxlbnwwfHx8fDE3NzU0NzAyMTl8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Black Mercedes Benz car close up"
+    },
+    "vehicle_1": {
+      "url": "https://images.unsplash.com/photo-1592032857148-5658283bb67b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzJ8MHwxfHNlYXJjaHw0fHxtb2Rlcm4lMjBjYXIlMjBzaG93cm9vbXxlbnwwfHx8fDE3NzU0NzAyMTl8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Red Audi A4 parked in a room"
+    },
+    "vehicle_2": {
+      "url": "https://images.unsplash.com/photo-1773213893330-f56d5be47f3d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTN8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjBzdXYlMjBkYXJrJTIwYWVzdGhldGljfGVufDB8fHx8MTc3NTQ3MDIxOXww&ixlib=rb-4.1.0&q=85",
+      "description": "Black car parked on paved street"
+    },
+    "vehicle_interior": {
+      "url": "https://images.unsplash.com/photo-1758411897888-3ca658535fdf?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjV8MHwxfHNlYXJjaHwzfHxjYXIlMjBkYXNoYm9hcmQlMjBpbnRlcmlvcnxlbnwwfHx8fDE3NzU0NzAyMTl8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Modern car interior with leather seats"
+    },
+    "location_edmonton": {
+      "url": "https://images.unsplash.com/photo-1617336422396-e1dfc4210ec5?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2Mzl8MHwxfHNlYXJjaHwzfHxlZG1vbnRvbiUyMHNreWxpbmUlMjB3aW50ZXJ8ZW58MHx8fHwxNzc1NDcwMjA5fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Edmonton city skyline during night time"
+    },
+    "testimonial_customer": {
+      "url": "https://images.pexels.com/photos/7144213/pexels-photo-7144213.jpeg",
+      "description": "Smiling woman sitting in her new car holding keys"
+    },
+    "abstract_texture": {
+      "url": "https://images.unsplash.com/photo-1760978632114-0939f0d60045?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNDR8MHwxfHNlYXJjaHwzfHxhYnN0cmFjdCUyMGRhcmslMjBtZXRhbGxpYyUyMHRleHR1cmV8ZW58MHx8fHwxNzc1NDcwMjE5fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Abstract metallic wave pattern"
+    },
+    "brand_logo_placeholder": {
+      "url": "https://images.unsplash.com/photo-1774876285816-7adcb5a19680?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwzfHxjYXIlMjBicmFuZCUyMGxvZ298ZW58MHx8fHwxNzc1NDcwMjA5fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Peugeot lion emblem"
+    }
+  },
+  "icons_library": "@phosphor-icons/react",
+  "instructions_to_main_agent": [
+    "NOTE: The stack uses .js (JavaScript), not .tsx (TypeScript). Ensure all generated code is in valid .jsx or .js files.",
+    "Install required dependencies: yarn add framer-motion @phosphor-icons/react lenis clsx tailwind-merge lucide-react",
+    "Use pure HTML/Tailwind for marketing layout structures (Bento grids, overlapping). Avoid default Shadcn wrapper sections.",
+    "DO NOT use native HTML inputs/selects for interactivity (forms, date pickers, dropdowns). ALWAYS use Shadcn UI components but override their styles heavily to match the dark aesthetic.",
+    "Implement Lenis for momentum scrolling on marketing pages to give a high-end feel.",
+    "For the Hero Section: Use a 100vh height with the `hero_background` image overlaid with `bg-black/50 bg-gradient-to-t from-[#0A0A0A]`. Build a powerful 'Tetris' Bento Grid search/filter right inside the hero.",
+    "Navigation MUST be persistent and visible on desktop. Use Crystal Glass technique: backdrop-blur-xl bg-black/60 with a 1px border. DO NOT use hamburger menus on desktop.",
+    "All text layers must pass APCA/WCAG contrast against background. Do not use grey text on black backgrounds for small text.",
+    "Ensure 'data-testid' attributes are on all interactive elements (buttons, links, form inputs) to aid robust automated testing.",
+    "Admin dashboard must follow the 'Control Room Grid' pattern (tight gaps, grid-cols-4, dense and utility-focused).",
+    "Override any Vercel/Shadcn default border radii to 'rounded-sm' (4px) or 'rounded-none' for a sharper, more luxurious, automotive feel.",
+    "Use 1px solid white/10 borders for card components rather than heavy drop shadows.",
+    "Incorporate micro-interactions: slight lift on hover for vehicle cards, staggered entrance using framer-motion."
+  ]
+}

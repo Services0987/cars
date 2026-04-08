@@ -1,0 +1,22 @@
+{
+  "name": "BuyCar Edmonton",
+  "short_name": "BuyCar",
+  "description": "Premium luxury car dealership offering exclusive test drives and exceptional financing options",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#C9A84C",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
